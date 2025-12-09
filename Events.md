@@ -1,4 +1,3 @@
-## Events
 Events are registered using the `@client.event` decorator, for example:
 ```py
 @client.event
