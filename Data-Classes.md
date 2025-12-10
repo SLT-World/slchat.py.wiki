@@ -31,7 +31,7 @@ set_description(text) | Sets the embed description.
 set_footer(text) | Sets the embed footer.
 set_avatar(url) | Sets the embed avatar URL.
 set_attachment(url, spoiler=False) | Sets the embed attachment URL.
-add_field(name, value, inline=False, color=None, icon=None) | Adds a field to the embed. `inline` controls whether the field displays inline. `color` and `icon` are not yet supported.
+add_field(name, value, inline=False) | Adds a field to the embed. `inline` controls whether the field displays inline.
 build() | Returns the generated embed markdown.
 
 #### Example
